@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #140714;
+}
+
+.header-inner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    padding: 20px 80px;
+    background-color: #240D24;
+}
+
+.logo{
+    color: #E5A93C;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Playfair Display', serif;
+}
+
+.nav{
+    display: flex;
+    gap: 40px;
+}
+
+.nav a{
+    text-decoration: none;
+    color: #F4F4F6;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: 'Montserrat', sans-serif;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.nav a:hover{
+    color: #E5A93C;
+}
+
+.nav a.active{
+    color: #E5A93C;
+}
+
+.favorites-button{
+    color: #140714;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: 'Montserrat', sans-serif;
+
+    background-color: #E5A93C;
+    width: 160px;
+    height: 42px;
+    border-radius: 6px;
+    border-width: 0;
+
+    cursor: pointer;
+}
+
+
+.hero{
+    min-height: 600px;
+    background: radial-gradient(ellipse at 70% 45%, #8C3265 0%, #140714 60%);
+    padding: 0 80px;
+    display: flex;
+    align-items: center;
+}
+
+.hero-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 20px;
+}
+
+.hero-content{
+    padding-top: 150px;
+}
+
+.hero-introduction{
+    color: #E5A93C;
+    font-size: 14px;
+    font-weight: unset;
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 16px;
+    letter-spacing: 2px; 
+}
+
+.hero h1{
+    color: #F4F4F6;
+    font-size: 56px;
+    font-weight: bold;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 24px;
+    line-height: 1.15;
+}
+
+.hero-text{
+    color: #B8B8C2;
+    font-size: 18px;
+    font-weight: 350;
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 36px;
+    max-width: 630px;
+}
+
+.toReapingButton{
+    color: #000000;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: 'Montserrat', sans-serif;
+
+    background-color: #E5A93C;
+    border-radius: 6px;
+    width: 220px;
+    height: 52px;
+    border-width: 0;
+
+    cursor: pointer;
+}
+
+.watchTrailerButton{
+    color: #FAF2F8;
+    font-size: 15px;
+    font-weight: 350;
+    font-family: 'Montserrat', sans-serif;
+
+    background-color: transparent;
+    border-radius: 6px;
+    border-color: #E5A93C;
+    width: 220px;
+    height: 52px;
+    border: 2px solid #E5A93C;
+
+    cursor: pointer;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.hero-visual img{
+    width: 100%;        
+    max-width: 640px;
+    margin: 0 auto;
+    padding-top: 50px;
+}
+
+
+
+
