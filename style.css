@@ -194,7 +194,48 @@ body{
     font-weight: 400;
 }
 
+.about {
+    padding: 60px 80px;
+}
 
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 50px;
+}
+
+.about h2{
+    color: #F4F4F6;
+    font-size: 36px;
+    font-weight: bold;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 20px;
+}
+
+.about-text {
+    color: #FFFFFF;
+    font-size: 16px;
+    line-height: 1.7;
+    font-weight: 300;
+    margin-bottom: 90px;
+}
+
+.about-meta {
+    color: #E5A93C;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.about-trailer {
+    border-radius: 12px;
+    overflow: hidden;
+    border: 2px solid rgb(229, 169, 60, 0.4);
+}
+
+.about-trailer img {
+    width: 100%;
+}
 
 
 @keyframes fade-up {
