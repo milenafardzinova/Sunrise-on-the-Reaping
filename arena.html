@@ -3,10 +3,155 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Арена</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">РАССВЕТ ЖАТВЫ</a>
+
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="tributes.html">Трибуты</a>
+                <a href="arena.html" class="active">Арена</a>
+                <a href="cabinet.html">Кабинет</a>
+            </nav>
+
+            <button class="favorites-button">Фавориты (0)</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="description">
+            <div class="container-description">
+                <h1>АРЕНА ВТОРОЙ КВАРТАЛЬНОЙ БОЙНИ</h1>
+                <p class="description-text">
+                    Нажмите на любой сектор «глаза» Арены, чтобы изучить его угрозы, и отправьте парашют с припасами выбранному трибуту.
+                </p>
+            </div>
+        </section>
+
+        <section class="map-section">
+            <div class="arena">
+                <img src="images/arena-map-ru.jpg" alt="">
+                <div class="arena-position-buttons">
+                    <button class="arena-position active">1</button>
+                    <button class="arena-position">2</button>
+                    <button class="arena-position">3</button>
+                    <button class="arena-position">4</button>
+                    <button class="arena-position">5</button>
+                </div>
+                
+            </div>
+
+            <div class="arena-description">
+                <div class="zone-info">
+                    <p class="sector-label">СЕКТОР 01 • ЦЕНТР АРЕНЫ</p>
+                    <h2>РОГ ИЗОБИЛИЯ</h2>
+                    <p class="danger-level">Уровень угрозы: КРИТИЧЕСКИЙ</p>
+                    <p class="zone-text">
+                        Центральный «зрачок» Арены, окружённый 48 пьедесталами трибутов. В первые секунды Жатвы здесь разворачивается главная схватка за оружие, рюкзаки и чистую воду.
+                    </p>
+                </div>
+
+                <div class="zone-info hidden">
+                    <p class="sector-label">СЕКТОР 02 • СЕВЕРО-ВОСТОК</p>
+                    <h2>ВУЛКАН</h2>
+                    <p class="danger-level">Уровень угрозы: ЭКСТРЕМАЛЬНЫЙ</p>
+                    <p class="zone-text">
+                        Действующий кратер с раскалёнными потоками лавы, ядовитыми испарениями и пепельными бурями. Высокая температура и обвалы горных пород смертельны для неподготовленных трибутов.
+                    </p>
+                </div>
+
+                <div class="zone-info hidden" >
+                    <p class="sector-label">СЕКТОР 03 • ЮЖНАЯ ДОЛИНА</p>
+                    <h2>ЯДОВИТЫЙ ЛУГ И РУЧЬИ</h2>
+                    <p class="danger-level">Уровень угрозы: ВЫСОКИЙ</p>
+                    <p class="zone-text">
+                        Обманчиво живописные поляны с яркими цветами и прозрачными ручьями. Почти вся растительность, пыльца и вода здесь смертельно токсичны без специального фильтра.
+                    </p>
+                </div>
+
+                <div class="zone-info hidden">
+                    <p class="sector-label">СЕКТОР 04 • СЕВЕРО-ЗАПАД</p>
+                    <h2>ЛАБИРИНТ ЖИВЫХ ИЗГОРОДЕЙ</h2>
+                    <p class="danger-level">Уровень угрозы: ВЫСОКИЙ</p>
+                    <p class="zone-text">
+                        Высокие стены из колючих кустарников, которые меняют конфигурацию по сигналу Распорядителей. Идеальное место для засад и скрытых ловушек.
+                    </p>
+                </div>
+
+                <div class="zone-info hidden">
+                    <p class="sector-label">СЕКТОР 05 • ЗАПАДНАЯ ГРАНИЦА</p>
+                    <h2>ТЁМНЫЙ ЛЕС И ОБРЫВ</h2>
+                    <p class="danger-level">Уровень угрозы: ПОВЫШЕННЫЙ</p>
+                    <p class="zone-text">
+                        Густая чаща с плотными кронами, не пропускающими солнечный свет, заканчивающаяся отвесным обрывом у силового поля. В тени прячутся переродки Капитолия.
+                    </p>
+                </div>
+
+                <a href="#supply-form" class="supply-button">Отправить припасы трибуту ↓</a>
+            </div>
+        </section>
+
+        <section class="supply-section" id="supply-form">
+            <div class="supply-card">
+                <h2>ОТПРАВИТЬ ПАРАШЮТ НА АРЕНУ</h2>
+                <div class="supply-grid">
+                    <form class="supply-form-card">
+                        <div class="form-field">
+                            <label for="tribute-select">Выберите трибута</label>
+                            <select id="tribute-select" class="input-field">
+                                <option value="haymitch">Хеймитч Эбернети (Дистрикт 12)</option>
+                                <option value="maysilee">Мэйсили Доннер (Дистрикт 12)</option>
+                                <option value="wyatt">Уайатт Кэллоу (Дистрикт 12)</option>
+                                <option value="silka">Силка Шарп (Дистрикт 1)</option>
+                                <option value="panache">Панаш Баркер (Дистрикт 1)</option>
+                                <option value="ampert">Амперт Латиер (Дистрикт 3)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="supply-select">Выберите припасы</label>
+                            <select id="supply-select" class="input-field">
+                                <option value="water">Фляга чистой воды</option>
+                                <option value="medicine">Мазь от ожогов и ядов</option>
+                                <option value="bread">Свежий хлеб из Дистрикта</option>
+                                <option value="knife">Метательный нож</option>
+                            </select>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="sponsor-note">Послание от спонсора</label>
+                            <input type="text" id="sponsor-note" class="input-field" placeholder="Напишите послание" required>
+                        </div>
+
+                        <button class="send-supply-button">Отправить парашют на Арену</button>
+                    </form>
+
+                    <div class="supply-history">
+                        
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <a href="index.html" class="logo">РАССВЕТ ЖАТВЫ</a>
+
+            <nav class="footer-nav">
+                <a href="index.html#about">О фильме</a>
+                <a href="tributes.html">Досье трибутов</a>
+                <a href="arena.html">Карта Арены</a>
+                <a href="cabinet.html">Личный кабинет</a>
+            </nav>
+
+            <img src="images/logo.png" alt="" class="logo2">
+        </div>
+    </footer>
 </body>
 </html>

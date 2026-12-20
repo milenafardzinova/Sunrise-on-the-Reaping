@@ -152,7 +152,7 @@ a{
     cursor: pointer;
 }
 
-.hero-buttons {
+.hero-buttons{
     display: flex;
     gap: 20px;
 }
@@ -211,7 +211,7 @@ a{
     font-weight: 400;
 }
 
-.about {
+.about{
     padding: 15px 80px;
 }
 
@@ -230,7 +230,7 @@ a{
     margin-bottom: 20px;
 }
 
-.about-text {
+.about-text{
     color: #FFFFFF;
     font-size: 16px;
     line-height: 1.7;
@@ -239,19 +239,19 @@ a{
     max-width: 560px;
 }
 
-.about-meta {
+.about-meta{
     color: #E5A93C;
     font-size: 14px;
     font-weight: 500;
 }
 
-.about-trailer {
+.about-trailer{
     border-radius: 12px;
     overflow: hidden;
     border: 2px solid rgb(229, 169, 60, 0.4);
 }
 
-.about-trailer img {
+.about-trailer img{
     width: 100%;
 }
 
@@ -280,7 +280,7 @@ a{
     font-weight: 500;
 }
 
-.all-tributes-link:hover {
+.all-tributes-link:hover{
     text-decoration: underline;
 }
 
@@ -374,14 +374,14 @@ a{
 
 /*СТИЛЬ ДЛЯ tributes.html*/
 .description{
-    padding: 30px 80px 25px;
+    padding: 40px 80px 25px;
 }
 
 .container-description h1{
     color: #FAF2F8;
     font-family: 'Playfair Display', serif;
     font-size: 44px;
-    margin-bottom: 22px;
+    margin-bottom: 8px;
 }
 
 .description-text{
@@ -419,7 +419,7 @@ a{
     border-color: #E5A93C;
 }
 
-.tributes-catalog {
+.tributes-catalog{
     padding: 0 80px 50px;
 }
 
@@ -437,7 +437,7 @@ a{
     transition: background-color 0.3s, color 0.3s, border-color 0.3s;
 }
 
-.support-button:hover {
+.support-button:hover{
     border-color: #E5A93C;
     background-color: rgba(229, 169, 60, 0.25);
 }
@@ -490,6 +490,217 @@ a{
     margin-bottom: 30px;
 }
 
+
+/*СТИЛЬ ДЛЯ arena.html*/
+.arena{
+    position: relative;
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #E5A93C;
+    background-color: #240D24;
+}
+
+.arena img{
+    width: 100%;
+    height: auto;
+}
+
+.arena-position{
+    position: absolute;
+    transform: translate(-50%, -50%);
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background-color: rgb(142, 107, 184, 0.7);
+    border: 2px solid #FAF2F8;
+    color: #FAF2F8;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s, background-color 0.3s, color 0.3s;
+}
+
+.arena-position:hover, .arena-position.active{
+    background-color: rgb(229, 169, 60, 0.7);
+    border-color: #FAF2F8;
+    color: #140714;
+    transform: translate(-50%, -50%) scale(1.15);
+}
+
+.arena-position:nth-child(1){
+    top: 47%;
+    left: 50%;
+}
+
+.arena-position:nth-child(2){
+    top: 13%;
+    left: 76%;
+}
+
+.arena-position:nth-child(3){
+    top: 66%;
+    left: 58%;
+}
+
+.arena-position:nth-child(4){
+    top: 25%;
+    left: 40%;
+}
+
+.arena-position:nth-child(5){
+    top: 36%;
+    left: 22%;
+}
+
+.map-section{
+    padding: 10px 80px 100px;
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 32px;
+    align-items: start;
+}
+
+.arena-description{
+    background-color: #240D24;
+    border: 1px solid rgba(142, 107, 184, 0.25);
+    border-radius: 12px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.zone-info.hidden{
+    display: none;
+}
+
+.sector-label{
+    color: #E5A93C;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+
+.arena-description h2{
+    color: #FFFFFF;
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+
+.danger-level{
+    color: #B82538;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 24px;
+}
+
+.zone-text{
+    color: #D6C2D4;
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.7;
+    margin-bottom: 40px;
+}
+
+.supply-button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #E5A93C;
+    border-radius: 8px;
+    color: #E5A93C;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    background-color: #140714;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.supply-button:hover{
+    background-color: #E5A93C;
+    color: #140714;
+}
+
+.supply-section{
+    padding: 0 80px 100px;
+}
+
+.supply-section h2{
+    color: #FAF2F8;
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 28px;
+}
+
+.supply-grid{
+    display: grid;
+    grid-template-columns: 0.9fr 1.15fr;
+    gap: 32px;
+    align-items: start;
+}
+
+.supply-form-card{
+    background-color: #240D24;
+    border: 1px solid rgba(142, 107, 184, 0.25);
+    border-radius: 12px;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-field{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-field label{
+    color: #FAF2F8;
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.input-field{
+    width: 100%;
+    height: 48px;
+    background-color: #140714;
+    border: 1px solid rgba(142, 107, 184, 0.35);
+    border-radius: 8px;
+    padding: 0 16px;
+    color: #FAF2F8;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+}
+
+.input-field:focus{
+    outline: none;
+    border-color: #E5A93C;
+}
+
+.send-supply-button{
+    width: 100%;
+    height: 54px;
+    margin-top: 6px;
+    background-color: #E5A93C;
+    color: #140714;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
 
 @keyframes fade-up {
     from {
