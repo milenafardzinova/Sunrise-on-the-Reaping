@@ -19,6 +19,11 @@ a{
     text-decoration: none;
 }
 
+/*ОБЩИЙ ХЭДЕР*/
+.header{
+    border-bottom: 1px solid rgba(142, 107, 184, 0.2);
+}
+
 .header-inner{
     display: flex;
     justify-content: space-between;
@@ -70,6 +75,8 @@ a{
     cursor: pointer;
 }
 
+
+/*СТИЛЬ ДЛЯ index.html*/
 
 .hero{
     min-height: 600px;
@@ -315,7 +322,7 @@ a{
     color: #FAF2F8;
     font-size: 20px;
     font-family: 'Montserrat', sans-serif;
-    margin-bottom: 8px;
+    margin-bottom: 15px;
 }
 
 .tribute-info span{
@@ -325,6 +332,8 @@ a{
     font-weight: 400;
 }
 
+
+/*ОБЩИЙ ФУТЕР*/
 .footer{
     width: 100%;
     background-color: #240D24;
@@ -361,6 +370,126 @@ a{
     height: 95px;
     width: auto;
 }
+
+
+/*СТИЛЬ ДЛЯ tributes.html*/
+.description{
+    padding: 30px 80px 25px;
+}
+
+.container-description h1{
+    color: #FAF2F8;
+    font-family: 'Playfair Display', serif;
+    font-size: 44px;
+    margin-bottom: 22px;
+}
+
+.description-text{
+    color: #D6C2D4;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.7;
+    max-width: 850px;
+}
+
+.filter-buttons{
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 0 80px 35px;
+}
+
+.filter-button{
+    padding: 14px 35px;
+    border-radius: 22px;
+    background-color: #240D24;
+    border:1px solid rgb(142, 107, 184, 0.6);
+
+    color: #FAF2F8;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    transition: transform 0.3s, border-color 0.3s,background-color 0.3s, color 0.3s;
+    cursor: pointer;
+}
+
+.filter-button:hover{
+    transform: translateY(-3px);
+    background-color: #E5A93C;
+    color: #140714;
+    border-color: #E5A93C;
+}
+
+.tributes-catalog {
+    padding: 0 80px 50px;
+}
+
+.support-button{
+    width: 100%;
+    padding: 14px;
+    border-radius: 8px;
+    background-color: transparent;
+    border: 2px solid rgba(229, 169, 60, 0.5);
+    color: #FAF2F8;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.support-button:hover {
+    border-color: #E5A93C;
+    background-color: rgba(229, 169, 60, 0.25);
+}
+
+.archive-section{
+    padding: 10px 80px 100px;
+}
+
+.archive-toggle{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 36px;
+}
+
+.hide-button{
+    padding: 16px 35px;
+    border-radius: 8px;
+    background-color: #240D24;
+    border:1px solid rgb(142, 107, 184, 0.6);
+
+    color: #FAF2F8;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.districts-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    background-color: #240D24;
+    border: 1px solid rgb(142, 107, 184, 0.2);
+    border-radius: 12px;
+    padding: 40px 48px;
+}
+
+.district-card h4{
+    font-family: 'Montserrat', sans-serif;
+    color: #E5A93C;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.district-card p{
+    font-family: 'Montserrat', sans-serif;
+    color: #D6C2D4;
+    font-size: 13px;
+    font-weight: bold;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
 
 @keyframes fade-up {
     from {
