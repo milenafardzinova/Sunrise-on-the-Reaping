@@ -23,7 +23,7 @@
     </header>
 
     <main>
-        <section class="registration-section">
+        <section class="registration-section hidden">
             <div class="registration-info">
                 <p class="registration-sign">КАПИТОЛИЙ • СИСТЕМА ПОКРОВИТЕЛЬСТВА</p>
                 <h1>ЛИЧНЫЙ КАБИНЕТ СПОНСОРА</h1>
@@ -55,7 +55,7 @@
                     <input type="text" class="input-field" placeholder="Имя спонсора" required >
                     <select id="status" class="input-field">
                         <option value="capitol">Гражданин Капитолия</option>
-                        <option value="sponsor">Золотой спонсор Игр</option>
+                        <option value="sponsor">Почётный спонсор 50-Х Голодных игр</option>
                         <option value="mentor">Ментор дистрикта</option>
                         <option value="gamemaker">Распорядитель Игр</option>
                     </select>
@@ -65,6 +65,97 @@
                 </form>
             </div>
         </section>
+
+
+        <section class="cabinet">
+            <div class="cabinet-header">
+                <div class="container-description">
+                    <h1>ЛИЧНЫЙ КАБИНЕТ<br>СПОНСОРА</h1>
+                    <p class="description-text">Ваши фавориты, посылки на Арену и персональный пропуск Капитолия.</p>
+                </div>
+
+                <div class="cabinet-actions">
+                    <button class="clear-data-button">Очистить все данные</button>
+                    <button class="logout-button">Выйти</button>
+                </div>
+            </div>
+
+            <div class="cabinet-block">
+                <h2>МОИ ФАВОРИТЫ (<span id="cabinet-fav-count">0</span>)</h2>
+                <div class="cabinet-favorites-grid" id="cabinet-favorites"></div>
+
+                <p class="empty-history">
+                        Вы пока не добавили ни одного фаворита. Перейдите в раздел «Трибуты», чтобы поддержать участников.
+                </p>
+            </div>
+
+            <div class="cabinet-block">
+                <h2>ИСТОРИЯ ОТПРАВЛЕННЫХ ПАРАШЮТОВ</h2>
+
+                <div class="table">
+                    <table class="parachutes-table">
+                        <thead>
+                            <tr>
+                                <th>КОМУ</th>
+                                <th>ГРУЗ</th>
+                                <th>ЗАПИСКА</th>
+                                <th>ВРЕМЯ</th>
+                                <th>СТАТУС</th>
+                            </tr>
+                        </thead>
+                        <tbody id="cabinet-parachutes">
+                            <tr>
+                                <!-- colspan="5" растягивает единственную ячейку с надписью История посылок пуста сразу на все 5 колонок таблицы-->
+                                <td colspan="5" class="empty-table-text">История посылок пуста</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="cabinet-block">
+                <h2>ОФИЦИАЛЬНЫЙ ПРОПУСК СПОНСОРА КАПИТОЛИЯ</h2>
+                <div class="pass-grid">
+                    <form class="supply-form-card" id="pass-form">
+                        <div class="form-field">
+                            <label for="sponsor-name">Имя и фамилия резидента</label>
+                            <input type="text" id="sponsor-name" class="input-field" placeholder="Например: Кориолан Сноу" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="sponsor-motto">Девиз спонсора</label>
+                            <input type="text" id="sponsor-motto" class="input-field" placeholder="Например: Пусть удача всегда будет с вами">
+                        </div>
+
+                        <button class="send-supply-button">Выпустить ID-карту спонсора</button>
+                    </form>
+
+                    <div class="sponsor-id-card">
+                         <div class="id-card-header">
+                            <div>
+                                <p class="id-card-title">КАПИТОЛИЙ ПАНЕМА</p>
+                                <p class="id-card-subtitle">УДОСТОВЕРЕНИЕ СПОНСОРА</p>
+                                <p class="id-card-number">CAPITOL-ID #50-6411</p>
+                            </div>
+                            <img src="images/logo.png" class="id-card-logo">
+                        </div>
+
+                        <div class="id-card-center">
+                            <h3 id="card-holder-name">РЕЗИДЕНТ КАПИТОЛИЯ</h3>
+                            <p class="id-card-role" id="card-holder-status">Почётный спонсор 50-Х Голодных игр</p>
+                            <p class="id-card-motto" id="card-holder-motto">«Пусть удача всегда будет с вами»</p>
+                        </div>
+
+                        <div class="id-card-bottom">
+                            <p class="id-card-access">УРОВЕНЬ ДОПУСКА: КВАРТАЛЬНАЯ БОЙНЯ • 50</p>
+                            <span class="id-card-status">СТАТУС: АКТИВЕН ✦</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
     </main>
     
 

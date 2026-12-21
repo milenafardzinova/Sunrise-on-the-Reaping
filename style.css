@@ -718,7 +718,7 @@ a{
 }
 
 
-/* СТИЛЬ ДЛЯ cabinet.html */
+/* СТИЛЬ ДЛЯ cabinet.html(для формы регистрации или входа) */
 .registration-section{
     display: grid;
     grid-template-columns: 1.6fr 1fr;
@@ -835,19 +835,238 @@ a{
     opacity: 0.9;
 }
 
+/* СТИЛЬ ДЛЯ cabinet.html(для личного кабинета) */
+
+.cabinet{
+    padding: 50px 80px 100px;
+}
+
+.cabinet-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 48px;
+    flex-wrap: wrap;
+}
+
+.cabinet-actions{
+    display: flex;
+    gap: 14px;
+}
+
+.clear-data-button, .logout-button{
+    padding: 12px 22px;
+    border-radius: 8px;
+    background-color: #140714;
+    border: 2px solid rgb(229, 169, 60, 0.6);
+    color: #D6C2D4;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: border-color 0.3s, color 0.3s, background-color 0.3s;
+}
+
+.clear-data-button:hover{
+    border-color: #B82538;
+    color: #FAF2F8;
+}
+
+.logout-button:hover{
+    border-color: #E5A93C;
+    color: #E5A93C;
+}
+
+.cabinet-block {
+    margin-bottom: 56px;
+}
+
+.cabinet-block h2{
+    color: #FAF2F8;
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 24px;
+}
+
+.cabinet-favorites-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.table{
+    background-color: #240D24;
+    border: 1px solid rgba(142, 107, 184, 0.25);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.parachutes-table{
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.parachutes-table th{
+    padding: 18px 24px;
+    background-color: rgba(20, 7, 20, 0.5);
+    border-bottom: 1px solid rgba(142, 107, 184, 0.25);
+    color: #E5A93C;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.parachutes-table td{
+    padding: 18px 24px;
+    border-bottom: 1px solid rgba(142, 107, 184, 0.25);
+    color: #D6C2D4;
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.parachutes-table .empty-table-text{
+   padding: 28px 24px;
+    color: #D6C2D4;
+    font-size: 14px;
+    text-align: center;
+    table-layout: fixed;/*фиксирует ширину столбцов, чтобы длинный текст в записке переносился на нову строку, а не двигал колонки*/
+}
+
+.parachutes-table th:nth-child(1){
+    width: 18%;
+}
+.parachutes-table th:nth-child(2){
+    width: 18%; 
+}
+.parachutes-table th:nth-child(3){
+    width: 36%;
+}
+.parachutes-table th:nth-child(4){
+    width: 13%;
+}
+.parachutes-table th:nth-child(5){
+    width: 15%;
+}
+
+.pass-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    align-items: stretch;
+}
+
+.sponsor-id-card{
+    background: linear-gradient(150deg, #1A081A, #4A1838, #6B4226, #3B184A, #1A081A);
+    background-size: 100% 300%; /*ширина фона равна ширине самой карты, высота фона в 3 раза больше высоты самой карты, из-за этого карта в каждый момент времени показывает только треть всего градиента, а остальная часть прячется за её границами и ждёт своей очереди*/
+    animation: holographic 5s linear infinite;
+
+    border: 1px solid rgba(229, 169, 60, 0.8);
+    border-radius: 16px;
+    padding: 32px 36px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 28px;
+}
+
+.id-card-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.id-card-title,
+.id-card-subtitle{
+    color: #E5A93C;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 4px;
+}
+
+.id-card-number{
+    color: #D6C2D4;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    margin-top: 8px;
+}
+
+.id-card-logo{
+    height: 64px;
+    width: auto;
+}
+
+.sponsor-id-card h3{
+    color: #FAF2F8;
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.id-card-role{
+    color: #E5A93C;
+    font-size: 14px;
+    font-weight: 550;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+
+.id-card-motto{
+    color: #FAF2F8;
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    font-style: italic;
+    margin-top: 12px;
+}
+
+.id-card-bottom{
+    padding-top: 20px;
+    border-top: 1px solid rgba(229, 169, 60, 0.25);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.id-card-access{
+    color: #D6C2D4;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.id-card-status{
+    text-align: right;
+    color: #E5A93C;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
 
 .hidden{
     display: none;
 }
 
+@keyframes holographic{
+    0%{
+        background-position: 50% 100%;
+    }
+    100%{
+        background-position: 50% 0%;
+    }
+}
 
-
-@keyframes fade-up {
-    from {
+@keyframes fade-up{
+    from{
         opacity: 0;
         transform: translateY(20px);
     }
-    to {
+    to{
         opacity: 1;
         transform: translateY(0);
     }
