@@ -13,6 +13,13 @@ html {
 body{
     background-color: #140714;
     font-family: 'Montserrat', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main{
+    flex: 1; /*растягивает центральную часть страницы на всё свободное пространство между шапкой и подвалом, прижимая футер ровно к низу экрана */
 }
 
 a{
@@ -575,9 +582,6 @@ a{
     justify-content: space-between;
 }
 
-.zone-info.hidden{
-    display: none;
-}
 
 .sector-label{
     color: #E5A93C;
@@ -712,6 +716,130 @@ a{
     font-weight: 300;
     text-align: center;
 }
+
+
+/* СТИЛЬ ДЛЯ cabinet.html */
+.registration-section{
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    width: 100%;
+    padding: 60px 80px 100px;
+    gap: 64px;
+    align-items: center;
+     background: radial-gradient(ellipse at 25% 50%, rgba(140, 50, 101, 0.5) 0%, #140714 65%);
+}
+
+.registration-sign{
+    color: #E5A93C;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 16px;
+}
+
+.registration-info h1{
+    color: #FAF2F8;
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.registration-text{
+    color: #D6C2D4;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.7;
+    max-width: 560px;
+    margin-bottom: 30px;
+}
+
+.registration-features{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.registration-features p{
+    display: flex;
+    align-items: center;
+    color: #D6C2D4;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.5;
+    gap: 10px;
+}
+
+.registration-features span{
+    color: #E5A93C;
+    font-size: 16px;
+}
+
+.registration-card{
+    width: 100%;
+    max-width: 480px;
+    background-color: #240D24;
+    border: 1px solid rgba(142, 107, 184, 0.25);
+    border-radius: 16px;
+    padding: 36px;
+}
+
+.registration-buttons{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: #140714;
+    border-radius: 8px;
+    padding: 4px;
+    margin-bottom: 24px;
+    border: 1px solid rgba(142, 107, 184, 0.2);
+}
+
+.registration-button{
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: transparent;
+    color: #B8B8C2;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.registration-button.active{
+    background-color: #E5A93C;
+    color: #140714;
+}
+
+.registration-form.form-field{
+    gap: 16px;
+}
+
+.login-button{
+    width: 100%;
+    height: 48px;
+    margin-top: 8px;
+    background-color: #E5A93C;
+    color: #140714;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.login-button:hover{
+    opacity: 0.9;
+}
+
+
+.hidden{
+    display: none;
+}
+
 
 
 @keyframes fade-up {

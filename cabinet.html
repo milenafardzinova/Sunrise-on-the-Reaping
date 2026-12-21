@@ -3,10 +3,84 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Личный кабинет</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">РАССВЕТ ЖАТВЫ</a>
+
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="tributes.html">Трибуты</a>
+                <a href="arena.html">Арена</a>
+                <a href="cabinet.html" class="active">Кабинет</a>
+            </nav>
+
+            <button class="favorites-button">Фавориты (0)</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="registration-section">
+            <div class="registration-info">
+                <p class="registration-sign">КАПИТОЛИЙ • СИСТЕМА ПОКРОВИТЕЛЬСТВА</p>
+                <h1>ЛИЧНЫЙ КАБИНЕТ СПОНСОРА</h1>
+                <p class="registration-text">
+                    Авторизуйтесь, чтобы управлять списком фаворитов 50-х Голодных игр, отслеживать отправленные на Арену парашюты и поддерживать трибутов.
+                </p>
+
+                <div class="registration-features">
+                    <p><span>✦</span> Сохранение выбранных фаворитов 50-х Игр</p>
+                    <p><span>✦</span> История отправленных парашютов и записок на Арену</p>
+                    <p><span>✦</span> Оформление официального пропуска спонсора Капитолия</p>
+                </div>
+            </div>
+
+
+            <div class="registration-card">
+                <div class="registration-buttons">
+                    <button class="registration-button active">Вход</button>
+                    <button class="registration-button">Регистрация</button>
+                </div>
+                
+                <form class="registration-form form-field" id="login-form"><!-- форма для входа-->
+                    <input type="email" class="input-field" placeholder="Введите почту" required>
+                    <input type="password" class="input-field" placeholder="Введите пароль" required>
+                    <button class="login-button">Войти в кабинет</button>
+                </form>
+
+                <form class="registration-form form-field hidden" id="registration-form"><!-- форма для регистрации-->
+                    <input type="text" class="input-field" placeholder="Имя спонсора" required >
+                    <select id="status" class="input-field">
+                        <option value="capitol">Гражданин Капитолия</option>
+                        <option value="sponsor">Золотой спонсор Игр</option>
+                        <option value="mentor">Ментор дистрикта</option>
+                        <option value="gamemaker">Распорядитель Игр</option>
+                    </select>
+                    <input type="email" class="input-field" placeholder="Введите почту" required>
+                    <input type="password" class="input-field" placeholder="Введите пароль" required>
+                    <button class="login-button">Зарегистрироваться</button>
+                </form>
+            </div>
+        </section>
+    </main>
     
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <a href="index.html" class="logo">РАССВЕТ ЖАТВЫ</a>
+
+            <nav class="footer-nav">
+                <a href="index.html#about">О фильме</a>
+                <a href="tributes.html">Досье трибутов</a>
+                <a href="arena.html">Карта Арены</a>
+                <a href="cabinet.html">Личный кабинет</a>
+            </nav>
+
+            <img src="images/logo.png" alt="" class="logo2">
+        </div>
+    </footer>
 </body>
 </html>
