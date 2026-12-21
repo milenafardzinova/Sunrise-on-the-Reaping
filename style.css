@@ -702,6 +702,18 @@ a{
     cursor: pointer;
 }
 
+.empty-history{
+    background-color: #240D24;
+    border: 1px dashed rgba(142, 107, 184, 0.3);
+    border-radius: 12px;
+    padding: 48px 24px;
+    color: #D6C2D4;
+    font-size: 14px;
+    font-weight: 300;
+    text-align: center;
+}
+
+
 @keyframes fade-up {
     from {
         opacity: 0;
