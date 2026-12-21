@@ -896,6 +896,42 @@ a{
     gap: 20px;
 }
 
+.empty-box{
+    background-color: #240D24;
+    border: 1px dashed rgba(142, 107, 184, 0.3);
+    border-radius: 12px;
+    padding: 44px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    text-align: center;
+}
+
+.empty-box p{
+    color: #D6C2D4;
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.empty-action-button{
+    display: flex;
+    align-items: center;
+    padding: 13px 26px;
+    background-color: #E5A93C;
+    color: #140714;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 8px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.empty-action-button:hover {
+    background-color: #F3BE54;
+    transform: translateY(-2px);
+}
+
 .table{
     background-color: #240D24;
     border: 1px solid rgba(142, 107, 184, 0.25);

@@ -84,15 +84,21 @@
                 <h2>МОИ ФАВОРИТЫ (<span id="cabinet-fav-count">0</span>)</h2>
                 <div class="cabinet-favorites-grid" id="cabinet-favorites"></div>
 
-                <p class="empty-history">
-                        Вы пока не добавили ни одного фаворита. Перейдите в раздел «Трибуты», чтобы поддержать участников.
-                </p>
+                <div class="empty-box" id="empty-favorites">
+                    <p>Вы ещё не поддержали ни одного трибута</p>
+                    <a href="tributes.html" class="empty-action-button">Перейти к выбору трибутов →</a>
+                </div>
             </div>
 
             <div class="cabinet-block">
                 <h2>ИСТОРИЯ ОТПРАВЛЕННЫХ ПАРАШЮТОВ</h2>
 
-                <div class="table">
+                <div class="empty-box" id="empty-parachutes">
+                    <p>Вы ещё не отправляли парашюты</p>
+                    <a href="arena.html#supply-form" class="empty-action-button">Перейти на Арену и отправить груз →</a>
+                </div>
+
+                <div class="table hidden">
                     <table class="parachutes-table">
                         <thead>
                             <tr>
@@ -103,12 +109,7 @@
                                 <th>СТАТУС</th>
                             </tr>
                         </thead>
-                        <tbody id="cabinet-parachutes">
-                            <tr>
-                                <!-- colspan="5" растягивает единственную ячейку с надписью История посылок пуста сразу на все 5 колонок таблицы-->
-                                <td colspan="5" class="empty-table-text">История посылок пуста</td>
-                            </tr>
-                        </tbody>
+                        <tbody id="cabinet-parachutes"></tbody>
                     </table>
                 </div>
             </div>
